@@ -1,0 +1,35 @@
+
+.accordion {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  
+  .accordion-button {
+    width: 100%;
+    padding: 16px 20px;
+    text-align: left;
+    font-size: 18px;
+    font-weight: 600;
+    background: #f2f2f2;
+    border: 1px solid #ddd;
+    cursor: pointer;
+  }
+  
+  .accordion-button:hover {
+    background: #e5e5e5;
+  }
+  
+  .accordion-button[aria-expanded="true"] {
+    background: #e0eaff;
+  }
+  
+  .accordion-content {
+    padding: 16px 20px;
+    border: 1px solid #ddd;
+    border-top: none;
+  }
+  
+  .accordion-content[hidden] {
+    display: none;
+  }
