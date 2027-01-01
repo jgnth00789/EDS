@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Your Project's Title...
 Your project's description...
 
@@ -32,3 +33,7 @@ npm run lint
 1. Install the [AEM CLI](https://github.com/adobe/helix-cli): `npm install -g @adobe/aem-cli`
 1. Start AEM Proxy: `aem up` (opens your browser at `http://localhost:3000`)
 1. Open the `{repo}` directory in your favorite IDE and start coding :)
+=======
+# EDS
+My EDS Banner
+>>>>>>> 5c1baa73e79d2b1caff2b9c30d140f8447b49fa1
